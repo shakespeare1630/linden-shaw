@@ -28,5 +28,4 @@ ACTIVE_PLAN = StagePlan(
     fill=0.999,
     render_cap=76,
     keep_dark=True,
-    merge_stack=True,
 )
